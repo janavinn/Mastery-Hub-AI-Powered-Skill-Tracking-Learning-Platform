@@ -60,7 +60,4 @@ Built with industry-standard security using **Spring Security** and **stateless 
 - **Custom UI System**: Built a completely custom CSS design system featuring shimmering loading skeletons, floating stats animations, and a responsive layout.
 - **Stateless Security**: Designed a secure authentication flow that manages user sessions via cryptographically signed JWTs.
 
----
 
-## 📸 Screenshots
-*(Add your screenshots here!)*
